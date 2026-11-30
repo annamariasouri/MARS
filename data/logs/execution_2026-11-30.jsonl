@@ -1,0 +1,8 @@
+{"timestamp": "2026-11-30T14:54:02.929491", "component": "download", "status": "START", "message": "Starting download for 2026-11-29", "metadata": {"date": "2026-11-29", "regions": ["thermaikos", "peiraeus", "limassol"]}}
+{"timestamp": "2026-11-30T14:54:29.770049", "component": "download", "status": "SUCCESS", "message": "Downloaded thermaikos", "metadata": {"date": "2026-11-29", "region": "thermaikos", "expansion": 0.0, "files": 4}}
+{"timestamp": "2026-11-30T14:55:21.298979", "component": "download", "status": "SUCCESS", "message": "Downloaded peiraeus", "metadata": {"date": "2026-11-29", "region": "peiraeus", "expansion": 0.05, "files": 4}}
+{"timestamp": "2026-11-30T14:55:46.565374", "component": "download", "status": "SUCCESS", "message": "Downloaded limassol", "metadata": {"date": "2026-11-29", "region": "limassol", "expansion": 0.0, "files": 4}}
+{"timestamp": "2026-11-30T14:55:50.113290", "component": "forecast", "status": "START", "message": "Starting forecasts for 2026-11-30", "metadata": {"date": "2026-11-30", "regions": ["limassol", "thermaikos", "peiraeus"]}}
+{"timestamp": "2026-11-30T14:55:50.154244", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for limassol", "metadata": {"date": "2026-11-30", "region": "limassol", "count": 1}}
+{"timestamp": "2026-11-30T14:55:50.194207", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for thermaikos", "metadata": {"date": "2026-11-30", "region": "thermaikos", "count": 1}}
+{"timestamp": "2026-11-30T14:55:50.221294", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for peiraeus", "metadata": {"date": "2026-11-30", "region": "peiraeus", "count": 1}}
