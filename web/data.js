@@ -2257,6 +2257,14 @@ window.MARS_DATA = {
     "risk_score": 84.3,
     "risk_pct": 10.3,
     "flag": 0
+   },
+   {
+    "date": "2026-12-06",
+    "predicted_chl": 0.767,
+    "threshold": 0.904,
+    "risk_score": 84.8,
+    "risk_pct": 10.3,
+    "flag": 0
    }
   ],
   "env": [
@@ -5173,17 +5181,26 @@ window.MARS_DATA = {
     "nh4": 0.215523,
     "no3": 2.776108,
     "po4": 0.383754,
-    "thetao": 16.554796,
-    "so": 37.0303
+    "thetao": 16.554708,
+    "so": 37.031013
    },
    {
     "date": "2026-12-04",
     "chl": 0.410492,
-    "nh4": 0.200075,
-    "no3": 2.418975,
-    "po4": 0.341713,
-    "thetao": 16.304512,
-    "so": 37.04676
+    "nh4": 0.202743,
+    "no3": 2.322514,
+    "po4": 0.333245,
+    "thetao": 16.305395,
+    "so": 37.028297
+   },
+   {
+    "date": "2026-12-05",
+    "chl": 0.401198,
+    "nh4": 0.183035,
+    "no3": 1.919576,
+    "po4": 0.283544,
+    "thetao": 16.108044,
+    "so": 37.288307
    }
   ],
   "accuracy": [
@@ -7164,6 +7181,13 @@ window.MARS_DATA = {
    {
     "target_date": "2026-12-05",
     "predicted_chl": 0.761,
+    "observed_chl": 0.401198,
+    "err": 0.359802,
+    "abs_err": 0.359802
+   },
+   {
+    "target_date": "2026-12-06",
+    "predicted_chl": 0.767,
     "observed_chl": null,
     "err": null,
     "abs_err": null
@@ -9417,6 +9441,14 @@ window.MARS_DATA = {
     "predicted_chl": 0.145,
     "threshold": 0.15,
     "risk_score": 97.0,
+    "risk_pct": 85.0,
+    "flag": 0
+   },
+   {
+    "date": "2026-12-06",
+    "predicted_chl": 0.142,
+    "threshold": 0.146,
+    "risk_score": 96.6,
     "risk_pct": 85.0,
     "flag": 0
    }
@@ -12341,11 +12373,20 @@ window.MARS_DATA = {
    {
     "date": "2026-12-04",
     "chl": 0.102367,
-    "nh4": 0.011676,
-    "no3": 0.04171,
-    "po4": 0.00276,
-    "thetao": 19.100332,
-    "so": 38.93291
+    "nh4": 0.011664,
+    "no3": 0.041672,
+    "po4": 0.002759,
+    "thetao": 19.10054,
+    "so": 38.93459
+   },
+   {
+    "date": "2026-12-05",
+    "chl": 0.096035,
+    "nh4": 0.013402,
+    "no3": 0.050163,
+    "po4": 0.002838,
+    "thetao": 18.92537,
+    "so": 38.939983
    }
   ],
   "accuracy": [
@@ -14326,6 +14367,13 @@ window.MARS_DATA = {
    {
     "target_date": "2026-12-05",
     "predicted_chl": 0.145,
+    "observed_chl": 0.096035,
+    "err": 0.048965,
+    "abs_err": 0.048965
+   },
+   {
+    "target_date": "2026-12-06",
+    "predicted_chl": 0.142,
     "observed_chl": null,
     "err": null,
     "abs_err": null
@@ -16568,6 +16616,14 @@ window.MARS_DATA = {
    },
    {
     "date": "2026-12-05",
+    "predicted_chl": 0.048,
+    "threshold": 0.049,
+    "risk_score": 98.8,
+    "risk_pct": 68.0,
+    "flag": 0
+   },
+   {
+    "date": "2026-12-06",
     "predicted_chl": 0.048,
     "threshold": 0.049,
     "risk_score": 98.8,
@@ -19495,11 +19551,20 @@ window.MARS_DATA = {
    {
     "date": "2026-12-04",
     "chl": 0.038463,
-    "nh4": 0.020262,
-    "no3": 0.181622,
-    "po4": 0.002068,
-    "thetao": 21.866331,
-    "so": 39.279373
+    "nh4": 0.020275,
+    "no3": 0.182293,
+    "po4": 0.00206,
+    "thetao": 21.866396,
+    "so": 39.27989
+   },
+   {
+    "date": "2026-12-05",
+    "chl": 0.038207,
+    "nh4": 0.020382,
+    "no3": 0.182145,
+    "po4": 0.002098,
+    "thetao": 21.72337,
+    "so": 39.276707
    }
   ],
   "accuracy": [
@@ -21536,6 +21601,13 @@ window.MARS_DATA = {
    {
     "target_date": "2026-12-05",
     "predicted_chl": 0.048,
+    "observed_chl": 0.038207,
+    "err": 0.009793,
+    "abs_err": 0.009793
+   },
+   {
+    "target_date": "2026-12-06",
+    "predicted_chl": 0.048,
     "observed_chl": null,
     "err": null,
     "abs_err": null
@@ -21544,11 +21616,11 @@ window.MARS_DATA = {
  }
 };
 window.MARS_META = {
- "generated_at": "2026-12-05T12:57:46Z",
+ "generated_at": "2026-12-06T12:54:36Z",
  "data_dir": "/home/runner/work/MARS/MARS/data",
  "coverage_start": "2026-02-13",
- "coverage_end": "2026-12-05",
- "forecast_days": 282,
+ "coverage_end": "2026-12-06",
+ "forecast_days": 283,
  "port_count": 3,
  "basin_count": 3,
  "validation": [

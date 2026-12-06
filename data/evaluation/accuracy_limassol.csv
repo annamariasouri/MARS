@@ -291,3 +291,4 @@ forecast_date,target_date,lat,lon,predicted_chl,observed_chl,err,abs_err,bloom_p
 ,2026-12-03,,,0.049,,,,False,False,|2026-12-03 00:00:00|None|None
 ,2026-12-04,,,0.049,,,,True,False,|2026-12-04 00:00:00|None|None
 ,2026-12-05,,,0.048,,,,False,False,|2026-12-05 00:00:00|None|None
+,2026-12-06,,,0.048,,,,False,False,|2026-12-06 00:00:00|None|None
