@@ -2289,6 +2289,14 @@ window.MARS_DATA = {
     "risk_score": 88.0,
     "risk_pct": 10.3,
     "flag": 0
+   },
+   {
+    "date": "2026-12-10",
+    "predicted_chl": 0.763,
+    "threshold": 0.854,
+    "risk_score": 89.4,
+    "risk_pct": 10.3,
+    "flag": 0
    }
   ],
   "env": [
@@ -5241,8 +5249,8 @@ window.MARS_DATA = {
     "nh4": 0.205647,
     "no3": 1.791443,
     "po4": 0.272725,
-    "thetao": 15.747357,
-    "so": 37.555416
+    "thetao": 15.747634,
+    "so": 37.55561
    },
    {
     "date": "2026-12-08",
@@ -5250,8 +5258,17 @@ window.MARS_DATA = {
     "nh4": 0.215045,
     "no3": 1.561104,
     "po4": 0.251845,
-    "thetao": 15.555449,
-    "so": 37.54232
+    "thetao": 15.555551,
+    "so": 37.534313
+   },
+   {
+    "date": "2026-12-09",
+    "chl": 0.40603,
+    "nh4": 0.229054,
+    "no3": 1.458023,
+    "po4": 0.249608,
+    "thetao": 15.407465,
+    "so": 37.425518
    }
   ],
   "accuracy": [
@@ -7260,6 +7277,13 @@ window.MARS_DATA = {
    {
     "target_date": "2026-12-09",
     "predicted_chl": 0.751,
+    "observed_chl": 0.40603,
+    "err": 0.34497,
+    "abs_err": 0.34497
+   },
+   {
+    "target_date": "2026-12-10",
+    "predicted_chl": 0.763,
     "observed_chl": null,
     "err": null,
     "abs_err": null
@@ -9545,6 +9569,14 @@ window.MARS_DATA = {
     "predicted_chl": 0.147,
     "threshold": 0.15,
     "risk_score": 97.8,
+    "risk_pct": 85.0,
+    "flag": 0
+   },
+   {
+    "date": "2026-12-10",
+    "predicted_chl": 0.148,
+    "threshold": 0.152,
+    "risk_score": 97.4,
     "risk_pct": 85.0,
     "flag": 0
    }
@@ -12508,8 +12540,17 @@ window.MARS_DATA = {
     "nh4": 0.012722,
     "no3": 0.049682,
     "po4": 0.002852,
-    "thetao": 18.353636,
-    "so": 38.950428
+    "thetao": 18.353582,
+    "so": 38.94992
+   },
+   {
+    "date": "2026-12-09",
+    "chl": 0.111439,
+    "nh4": 0.014107,
+    "no3": 0.05551,
+    "po4": 0.002923,
+    "thetao": 18.25295,
+    "so": 38.931614
    }
   ],
   "accuracy": [
@@ -14518,6 +14559,13 @@ window.MARS_DATA = {
    {
     "target_date": "2026-12-09",
     "predicted_chl": 0.147,
+    "observed_chl": 0.111439,
+    "err": 0.035561,
+    "abs_err": 0.035561
+   },
+   {
+    "target_date": "2026-12-10",
+    "predicted_chl": 0.148,
     "observed_chl": null,
     "err": null,
     "abs_err": null
@@ -16795,6 +16843,14 @@ window.MARS_DATA = {
     "predicted_chl": 0.048,
     "threshold": 0.049,
     "risk_score": 99.3,
+    "risk_pct": 68.0,
+    "flag": 0
+   },
+   {
+    "date": "2026-12-10",
+    "predicted_chl": 0.048,
+    "threshold": 0.048,
+    "risk_score": 99.2,
     "risk_pct": 68.0,
     "flag": 0
    }
@@ -19758,8 +19814,17 @@ window.MARS_DATA = {
     "nh4": 0.020216,
     "no3": 0.184497,
     "po4": 0.002363,
-    "thetao": 21.145529,
-    "so": 39.256996
+    "thetao": 21.145409,
+    "so": 39.256702
+   },
+   {
+    "date": "2026-12-09",
+    "chl": 0.0395,
+    "nh4": 0.020439,
+    "no3": 0.183183,
+    "po4": 0.002407,
+    "thetao": 20.976439,
+    "so": 39.252247
    }
   ],
   "accuracy": [
@@ -21824,6 +21889,13 @@ window.MARS_DATA = {
    {
     "target_date": "2026-12-09",
     "predicted_chl": 0.048,
+    "observed_chl": 0.0395,
+    "err": 0.0085,
+    "abs_err": 0.0085
+   },
+   {
+    "target_date": "2026-12-10",
+    "predicted_chl": 0.048,
     "observed_chl": null,
     "err": null,
     "abs_err": null
@@ -21832,11 +21904,11 @@ window.MARS_DATA = {
  }
 };
 window.MARS_META = {
- "generated_at": "2026-12-09T17:40:17Z",
+ "generated_at": "2026-12-10T19:16:02Z",
  "data_dir": "/home/runner/work/MARS/MARS/data",
  "coverage_start": "2026-02-13",
- "coverage_end": "2026-12-09",
- "forecast_days": 286,
+ "coverage_end": "2026-12-10",
+ "forecast_days": 287,
  "port_count": 3,
  "basin_count": 3,
  "validation": [
