@@ -2342,3 +2342,11 @@
 {"timestamp": "2026-12-14T20:26:56.703081", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for limassol", "metadata": {"date": "2026-12-14", "region": "limassol", "count": 1}}
 {"timestamp": "2026-12-14T20:26:56.753304", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for thermaikos", "metadata": {"date": "2026-12-14", "region": "thermaikos", "count": 1}}
 {"timestamp": "2026-12-14T20:26:56.791802", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for peiraeus", "metadata": {"date": "2026-12-14", "region": "peiraeus", "count": 1}}
+{"timestamp": "2026-12-16T00:01:16.806539", "component": "download", "status": "START", "message": "Starting download for 2026-12-15", "metadata": {"date": "2026-12-15", "regions": ["thermaikos", "peiraeus", "limassol"]}}
+{"timestamp": "2026-12-16T00:01:39.201335", "component": "download", "status": "SUCCESS", "message": "Downloaded thermaikos", "metadata": {"date": "2026-12-15", "region": "thermaikos", "expansion": 0.0, "files": 4}}
+{"timestamp": "2026-12-16T00:02:22.796510", "component": "download", "status": "SUCCESS", "message": "Downloaded peiraeus", "metadata": {"date": "2026-12-15", "region": "peiraeus", "expansion": 0.05, "files": 4}}
+{"timestamp": "2026-12-16T00:02:43.866553", "component": "download", "status": "SUCCESS", "message": "Downloaded limassol", "metadata": {"date": "2026-12-15", "region": "limassol", "expansion": 0.0, "files": 4}}
+{"timestamp": "2026-12-16T00:02:49.097210", "component": "forecast", "status": "START", "message": "Starting forecasts for 2026-12-16", "metadata": {"date": "2026-12-16", "regions": ["limassol", "thermaikos", "peiraeus"]}}
+{"timestamp": "2026-12-16T00:02:49.177704", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for limassol", "metadata": {"date": "2026-12-16", "region": "limassol", "count": 1}}
+{"timestamp": "2026-12-16T00:02:49.242284", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for thermaikos", "metadata": {"date": "2026-12-16", "region": "thermaikos", "count": 1}}
+{"timestamp": "2026-12-16T00:02:49.338799", "component": "forecast", "status": "SUCCESS", "message": "Generated 1 forecasts for peiraeus", "metadata": {"date": "2026-12-16", "region": "peiraeus", "count": 1}}
